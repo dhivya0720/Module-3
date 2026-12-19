@@ -30,3 +30,4 @@ else:
 
 
 ## Result
+The given string "google" is not a palindrome.
